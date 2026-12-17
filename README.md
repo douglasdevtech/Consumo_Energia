@@ -1,4 +1,4 @@
-![Capa do Projeto](imagens/capa-consumo-energia.png)
+![Capa do Projeto](Canal-Solar-Energia-IA-o-que-o-setor-eletrico-precisa-saber-agora-1200x900.webp)
 
 # ⚡ Análise e Previsão do Consumo de Energia Elétrica
 
