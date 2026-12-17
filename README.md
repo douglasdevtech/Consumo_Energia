@@ -1,3 +1,7 @@
+![Capa do Projeto](imagens/capa-consumo-energia.png)
+
+# ⚡ Análise e Previsão do Consumo de Energia Elétrica
+
 Previsão de Demanda de Energia Elétrica no Brasil | Machine Learning
 📌 Sobre o Projeto
 Projeto de Ciência de Dados desenvolvido com o objetivo de analisar o comportamento do consumo de energia elétrica no Brasil e aplicar modelos de Machine Learning para previsão da demanda energética por região.
